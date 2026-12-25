@@ -71,5 +71,164 @@ while learning programming.
 - create a business or two.
 
 ---
+My roadmap for coding
+
+abcde = project comlete
+abcde = almost complete or current one
+
+developer-portfolio/
+│
+├── README.md
+│
+├── Stage-1-Foundations/
+│   │
+│   ├── Learning/
+│   │   ├── Python-Basics/
+│   │   ├── HTML/
+│   │   ├── CSS/
+│   │   ├── JavaScript-Basics/
+│   │   ├── HTML-Forms/
+│   │   ├── Form-Validation/
+│   │   ├── CSharp-Basics/
+│   │   ├── SQL-Basics/
+│   │   └── Git-GitHub/
+│   │
+│   ├── Project-1-Number-Guessing/
+│   ├── Project-2-Anime-Quiz/
+│   ├── Project-3-Personal-Website/
+│   ├── Project-4-Contact-Feedback-Form/
+│   ├── Project-5-Registration-Form/
+│   ├── Project-6-Interactive-Quiz-Website/
+│   ├── Project-7-Calculator/
+│   ├── Project-8-Student-Database/
+│   └── Project-9-RPG-Battle-Simulator/
+│
+├── Stage-2-Applications-Databases/
+│   │
+│   ├── Learning/
+│   │   ├── Advanced-SQL/
+│   │   ├── SQLite/
+│   │   ├── PostgreSQL/
+│   │   ├── Database-Design/
+│   │   ├── Python-SQL-Connections/
+│   │   ├── CSharp-SQL-Connections/
+│   │   ├── Backend-Development/
+│   │   ├── REST-APIs/
+│   │   ├── JSON/
+│   │   ├── Authentication/
+│   │   ├── Password-Hashing/
+│   │   ├── CRUD-Operations/
+│   │   └── Testing-Debugging-Security/
+│   │
+│   ├── Banking-System/
+│   ├── Student-Management/
+│   ├── Anime-Information-Website/
+│   ├── Password-Manager/
+│   ├── Library-Management/
+│   ├── Weather-Application/
+│   └── Task-Manager/
+│
+├── Stage-3-Game-Development/
+│   │
+│   ├── Learning/
+│   │   ├── Game-Loops/
+│   │   ├── Game-States/
+│   │   ├── Player-Movement/
+│   │   ├── Collision-Detection/
+│   │   ├── Object-Oriented-Game-Design/
+│   │   ├── Algorithms/
+│   │   ├── Data-Structures/
+│   │   ├── Enemy-AI/
+│   │   ├── Random-Generation/
+│   │   ├── Saving-Loading/
+│   │   ├── Game-UI-Animations/
+│   │   ├── Multiplayer-Basics/
+│   │   └── Game-Testing-Balancing/
+│   │
+│   ├── Anime-Trivia/
+│   ├── Anime-RPG/
+│   ├── Chess/
+│   ├── Card-Battle/
+│   ├── Survival-Game/
+│   ├── Memory-Game/
+│   └── Fighting-Game/
+│
+├── Stage-4-Advanced-Web-Development/
+│   │
+│   ├── Learning/
+│   │   ├── React/
+│   │   ├── TypeScript/
+│   │   ├── NextJS/
+│   │   ├── NodeJS/
+│   │   ├── ASP-NET-Core/
+│   │   └── Tailwind-CSS/
+│   │
+│   └── Practice-Projects/
+│
+├── Stage-5-Advanced-Backend-SQL/
+│   ├── Learning/
+│   │   ├── Advanced-Database-Architecture/
+│   │   ├── Authentication-Authorisation/
+│   │   ├── API-Security/
+│   │   ├── Database-Optimisation/
+│   │   └── Backend-Architecture/
+│   │
+│   └── Practice-Projects/
+│
+├── Stage-6-Full-Stack-Websites/
+│   ├── Ultimate-Quiz-Platform/
+│   ├── Learning-Management-System/
+│   ├── Social-Community-Website/
+│   ├── Online-Booking-System/
+│   └── Admin-Dashboard/
+│
+├── Stage-7-Website-Recreations/
+│   ├── GitHub-Inspired/
+│   ├── YouTube-Inspired/
+│   ├── Discord-Inspired/
+│   ├── Reddit-Inspired/
+│   ├── Amazon-Inspired/
+│   ├── Chess-Com-Inspired/
+│   ├── WhatsApp-Inspired/
+│   ├── TikTok-Inspired/
+│   ├── Spotify-Inspired/
+│   └── Trello-Inspired/
+│
+├── Stage-8-Deployment-Professional-Skills/
+│   ├── Hosting/
+│   ├── Cloud-Databases/
+│   ├── Environment-Variables/
+│   ├── GitHub-Actions/
+│   ├── CI-CD/
+│   ├── Testing/
+│   ├── Security/
+│   └── Monitoring/
+│
+└── Final-Boss-Ultimate-Anime-Hub/
+    │
+    ├── Frontend/
+    ├── Backend/
+    ├── Database/
+    ├── Authentication/
+    ├── Anime-Information/
+    ├── Character-Profiles/
+    ├── Anime-News/
+    ├── Quizzes/
+    ├── Leaderboards/
+    ├── User-Accounts/
+    ├── Favourites-Watchlists/
+    ├── Social-Features/
+    ├── Admin-Dashboard/
+    │
+    └── Games-Centre/
+        ├── Anime-Trivia/
+        ├── Anime-RPG/
+        ├── Chess/
+        ├── Card-Battle/
+        ├── Survival-Game/
+        ├── Memory-Game/
+        └── Fighting-Game/
+
+---
 
 Thanks for visiting my portfolio!
