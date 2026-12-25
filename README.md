@@ -69,7 +69,7 @@ while learning programming.
 - Create more advanced applications.
 - Get a job in coding
 - create a business or two.
-
+  
 ---
 
 Thanks for visiting my portfolio!
