@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Projects</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="page-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <button id="sidebar-toggle" aria-label="Toggle sidebar">
+                <span></span>
+                <span></span>
+            </button>
+
+            <h2>My Portfolio</h2>
+
+            <button id="theme-toggle">☀️ Light Mode</button>
+
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="projects.html" class="active">Projects</a>
+                <a href="learning.html">Learning</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="hero">
+
+                <p class="hero-tag">WHAT I'VE BUILT</p>
+
+                <h1>My Projects</h1>
+
+                <p class="hero-description">
+                    Explore the projects I've created while learning
+                    programming and developing my skills.
+                </p>
+
+            </header>
+
+
+            <!-- PYTHON PROJECTS -->
+            <section class="reveal">
+
+                <h2>Python Projects</h2>
+
+                <div class="project-card">
+
+                    <h3>Number Guessing Game</h3>
+
+                    <p>
+                        A game where the player tries to guess a randomly
+                        generated number. It uses variables, loops,
+                        conditions and Python's random module.
+                    </p>
+
+                    <p class="project-tech">
+                        Technologies: Python
+                    </p>
+
+                </div>
+
+
+                <div class="project-card">
+
+                    <h3>Anime Quiz 2.0</h3>
+
+                    <p>
+                        An interactive quiz testing knowledge of anime
+                        characters, stories and different anime series.
+                    </p>
+
+                    <p class="project-tech">
+                        Technologies: Python
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- WEB DEVELOPMENT PROJECTS -->
+            <section class="reveal">
+
+                <h2>Web Development Projects</h2>
+
+                <div class="project-card">
+
+                    <h3>Developer Portfolio</h3>
+
+                    <p>
+                        My personal website where I showcase my programming
+                        journey, projects, skills and achievements.
+                    </p>
+
+                    <p class="project-tech">
+                        Technologies: HTML, CSS, JavaScript
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- FUTURE PROJECTS -->
+            <section class="reveal">
+
+                <h2>Future Projects</h2>
+
+                <p>
+                    I plan to create more advanced websites, applications,
+                    games and software as I continue learning.
+                </p>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        // THEME TOGGLE
+
+        const themeButton = document.getElementById("theme-toggle");
+
+        const savedTheme = localStorage.getItem("theme");
+
+        if (savedTheme === "light") {
+            document.body.classList.add("light-mode");
+        }
+
+        function updateButton() {
+
+            if (document.body.classList.contains("light-mode")) {
+                themeButton.textContent = "🌙 Dark Mode";
+            } else {
+                themeButton.textContent = "☀️ Light Mode";
+            }
+
+        }
+
+        updateButton();
+
+        themeButton.addEventListener("click", function() {
+
+            document.body.classList.toggle("light-mode");
+
+            if (document.body.classList.contains("light-mode")) {
+                localStorage.setItem("theme", "light");
+            } else {
+                localStorage.setItem("theme", "dark");
+            }
+
+            updateButton();
+
+        });
+
+
+        // SIDEBAR TOGGLE
+
+        const sidebarButton = document.getElementById("sidebar-toggle");
+
+        const pageLayout = document.querySelector(".page-layout");
+
+        sidebarButton.addEventListener("click", function() {
+
+            pageLayout.classList.toggle("sidebar-collapsed");
+
+        });
+
+
+        // SCROLL REVEAL
+
+        const revealElements = document.querySelectorAll(".reveal");
+
+        const observer = new IntersectionObserver(function(entries) {
+
+            entries.forEach(function(entry) {
+
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                }
+
+            });
+
+        }, {
+            threshold: 0.1
+        });
+
+        revealElements.forEach(function(element) {
+            observer.observe(element);
+        });
+
+    </script>
+
+</body>
+</html>
