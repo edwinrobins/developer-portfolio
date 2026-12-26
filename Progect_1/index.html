@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Edwin Robins' coding journey</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="page-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <button id="sidebar-toggle" aria-label="Toggle sidebar">
+                <span></span>
+                <span></span>
+            </button>
+
+            <h2>My Portfolio</h2>
+
+            <button id="theme-toggle">☀️ Light Mode</button>
+
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="learning.html">Learning</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="hero">
+
+                <p class="hero-tag">MY DEVELOPER JOURNEY</p>
+
+                <h1>Welcome to My Portfolio!</h1>
+
+                <p class="hero-description">
+                    Building projects, learning new technologies,
+                    and turning ideas into reality.
+                </p>
+
+            </header>
+
+
+            <section class="reveal" id="about">
+
+                <h2>About Me</h2>
+
+                <p>
+                    I am a young developer from the UK who has enjoyed coding
+                    from an early age. I have always been interested in puzzles,
+                    chess, technology and creative problem-solving. I enjoy
+                    learning new programming languages and challenging myself
+                    by building different projects.
+                </p>
+
+            </section>
+
+
+            <section class="reveal" id="skills">
+
+                <h2>My Skills</h2>
+
+                <p>
+                    I am currently learning several programming languages and
+                    technologies, including Python, HTML, CSS, JavaScript, C#,
+                    React, Next.js and SQL. I am developing my skills in
+                    frontend development, backend development, databases and
+                    problem-solving.
+                </p>
+
+            </section>
+
+
+            <section class="reveal" id="projects">
+
+                <h2>My Projects</h2>
+
+                <p>
+                    I enjoy creating projects that help me improve my programming
+                    skills. Some of my projects include a Number Guessing Game,
+                    Anime Quiz 2.0 and my Personal Developer Portfolio. I plan
+                    to build more advanced applications, websites and games
+                    as I continue learning.
+                </p>
+
+            </section>
+
+
+            <section class="reveal" id="goals">
+
+                <h2>My Goals</h2>
+
+                <p>
+                    My goal is to become a skilled full-stack developer who can
+                    create complete applications, websites and games. I also
+                    want to improve my chess skills, learn more about business
+                    and eventually use my programming knowledge to create
+                    useful products and build successful businesses.
+                </p>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        // THEME TOGGLE
+
+        const themeButton = document.getElementById("theme-toggle");
+
+        const savedTheme = localStorage.getItem("theme");
+
+        if (savedTheme === "light") {
+            document.body.classList.add("light-mode");
+        }
+
+        function updateButton() {
+
+            if (document.body.classList.contains("light-mode")) {
+                themeButton.textContent = "🌙 Dark Mode";
+            } else {
+                themeButton.textContent = "☀️ Light Mode";
+            }
+
+        }
+
+        updateButton();
+
+        themeButton.addEventListener("click", function() {
+
+            document.body.classList.toggle("light-mode");
+
+            if (document.body.classList.contains("light-mode")) {
+                localStorage.setItem("theme", "light");
+            } else {
+                localStorage.setItem("theme", "dark");
+            }
+
+            updateButton();
+
+        });
+
+
+        // SCROLL REVEAL ANIMATION
+
+        const revealElements = document.querySelectorAll(".reveal");
+
+        const observer = new IntersectionObserver(function(entries) {
+
+            entries.forEach(function(entry) {
+
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                }
+
+            });
+
+        }, {
+            threshold: 0.1
+        });
+
+        revealElements.forEach(function(element) {
+            observer.observe(element);
+        });
+
+
+        // SIDEBAR TOGGLE
+
+        const sidebarButton = document.getElementById("sidebar-toggle");
+
+        const pageLayout = document.querySelector(".page-layout");
+
+        sidebarButton.addEventListener("click", function() {
+
+            pageLayout.classList.toggle("sidebar-collapsed");
+
+        });
+        // ACTIVE NAVIGATION
+
+const sections = document.querySelectorAll("main section");
+const navLinks = document.querySelectorAll(".sidebar nav a");
+
+const navObserver = new IntersectionObserver(function(entries) {
+
+    entries.forEach(function(entry) {
+
+        if (entry.isIntersecting) {
+
+            navLinks.forEach(function(link) {
+                link.classList.remove("active");
+            });
+
+            const activeLink = document.querySelector(
+                '.sidebar nav a[href="#' + entry.target.id + '"]'
+            );
+
+            if (activeLink) {
+                activeLink.classList.add("active");
+            }
+
+        }
+
+    });
+
+}, {
+    threshold: 0.5
+});
+
+sections.forEach(function(section) {
+    navObserver.observe(section);
+});
+    </script>
+
+</body>
+</html>
